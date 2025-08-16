@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Intermediate Class Resources - NEXT STEP</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet"/>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: url('https://images.unsplash.com/photo-1529070538774-1843cb3265df?auto=format&fit=crop&w=1920&q=80')
+        no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+    }
+
+    .overlay {
+      background-color: rgba(0, 0, 0, 0.75);
+      min-height: 100vh;
+      padding: 40px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    nav {
+      width: 100%;
+      background: rgba(0, 0, 0, 0.65);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 25px;
+      margin-bottom: 30px;
+      backdrop-filter: blur(8px);
+    }
+
+    nav .logo {
+      font-size: 24px;
+      font-weight: 700;
+      color: #00eaff;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li {
+      position: relative;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 8px 15px;
+    }
+
+    /* ------- Dropdown Smooth Hover ------- */
+    nav ul ul {
+      display: block;
+      opacity: 0;
+      visibility: hidden;
+      position: absolute;
+      top: 40px;
+      left: 0;
+      background: rgba(0, 0, 0, 0.9);
+      border-radius: 8px;
+      padding: 10px 0;
+      min-width: 160px;
+      transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+
+    nav ul li:hover > ul {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    nav ul ul li {
+      margin: 0;
+    }
+
+    nav ul ul a {
+      display: block;
+      padding: 10px 20px;
+    }
+    /* ------------------------------------- */
+
+    .container {
+      max-width: 1100px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    .header {
+      text-align: center;
+    }
+
+    .header h1 {
+      font-size: 36px;
+    }
+
+    .section {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 16px;
+      padding: 30px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    }
+
+    .section h2 {
+      margin-top: 0;
+      font-size: 24px;
+      margin-bottom: 15px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 10px;
+    }
+
+    a {
+      color: #00eaff;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      .section {
+        padding: 20px;
+      }
+      .header h1 {
+        font-size: 28px;
+      }
+      .section h2 {
+        font-size: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="overlay">
+  <nav>
+    <div class="logo">NEXT STEP</div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+
+      </li>
+      <li><a href="contact.html">Contact Us</a></li>
+            <li>
+        <a href="#">Resources ▾</a>
+        <ul>
+          <li><a href="after10.html">After 10th</a></li>
+          <li style="pointer-events: none; opacity: 0.6;"><a href="inter.html">Intermediate</a></li>
+          <li><a href="btech.html">BTech</a></li>
+          <li><a href="degree.html">Degree</a></li>
+          <li><a href="diploma.html">Diploma</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+
+  <div class="header">
+    <h1>📘 Intermediate (Class 11 & 12) Resources</h1>
+  </div>
+
+  <div class="container">
+    <div class="section">
+      <h2>📝 Syllabus Overview</h2>
+      <ul>
+        <li><strong>Science Stream:</strong> Physics, Chemistry, Maths/Biology, English</li>
+        <li><strong>Commerce Stream:</strong> Accounts, Economics, Business Studies, English</li>
+        <li><strong>Arts/Humanities:</strong> History, Political Science, Sociology, Psychology, Languages</li>
+      </ul>
+    </div>
+
+    <!-- ===== Added visualization block after syllabus ===== -->
+    <div class="section">
+      <h2>📂 Explore Other Resources Quickly</h2>
+      <ul>
+        <li><a href="after10.html">Explore After 10th Resources</a></li>
+        <li><a href="btech.html">Explore BTech Materials</a></li>
+        <li><a href="degree.html">Explore Degree Guides</a></li>
+        <li><a href="diploma.html">Explore Diploma Notes</a></li>
+      </ul>
+    </div>
+    <!-- ==================================================== -->
+
+    <div class="section">
+      <h2>📚 Recommended Books</h2>
+      <ul>
+        <li>✅ NCERT Textbooks (CBSE & State Boards)</li>
+        <li>✅ HC Verma – Physics</li>
+        <li>✅ RD Sharma / RS Aggarwal – Mathematics</li>
+        <li>✅ TS Grewal – Accounts (Commerce)</li>
+        <li>✅ Arihant / Together With – Practice Guides</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>🎥 Best YouTube Channels</h2>
+      <ul>
+        <li><a href="https://www.youtube.com/c/PhysicsWallah" target="_blank">Physics Wallah</a> – Science Stream</li>
+        <li><a href="https://www.youtube.com/c/MagnetBrainsEducation" target="_blank">Magnet Brains</a> – Full Course</li>
+        <li><a href="https://www.youtube.com/c/KhanAcademy" target="_blank">Khan Academy</a> – Conceptual Learning</li>
+        <li><a href="https://www.youtube.com/c/CommerceBaba" target="_blank">Commerce Baba</a> – Commerce Classes</li>
+        <li><a href="https://www.youtube.com/c/DIGITALCLASSES" target="_blank">Digital Classes</a> – Humanities Subjects</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>🌐 Online Study Platforms</h2>
+      <ul>
+        <li><a href="https://ncert.nic.in/textbook.php" target="_blank">📘 NCERT Books (Free Download)</a></li>
+        <li><a href="https://diksha.gov.in/" target="_blank">📘 NCERT Books (Free Download)</a></li>
+        </ul>
+        </div>
+      </div>
+      </body>
+      </html>
+     

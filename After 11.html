@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>After Intermediate Options</title>
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:700,400&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Montserrat', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-image: url('https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=1500&q=80');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      color: #fff;
+      min-height: 100vh;
+    }
+    nav {
+      background: rgba(0,0,0,0.8);
+      padding: 18px 36px;
+      display: flex;
+      justify-content: flex-end;
+      align-items: right;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      gap: 28px;
+      border-bottom: 2px solid #00ffd5;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      margin-left: 24px;
+      font-size: 1.1em;
+      transition: color 0.3s;
+      letter-spacing: 1px;
+    }
+    nav a:hover {
+      color: #00ffd5;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 40px auto;
+      background: rgba(0,0,0,0.65);
+      border-radius: 18px;
+      padding: 32px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+    }
+    h1 {
+      text-align: center;
+      color: #00ffd5;
+      font-size: 2.3em;
+      margin-bottom: 10px;
+      letter-spacing: 2px;
+      font-weight: 700;
+    }
+    .card-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 32px;
+      margin-top: 32px;
+      align-items: stretch;
+    }
+    .card {
+      background: rgba(255,255,255,0.13);
+      border-radius: 16px;
+      padding: 24px 20px;
+      min-width: 260px;
+      max-width: 340px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.18);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-bottom: 16px;
+      position: relative;
+      border: 2px solid #00ffd5;
+    }
+    .card h2 {
+      color: #00ffd5;
+      font-size: 1.3em;
+      margin-bottom: 12px;
+      text-align: center;
+      font-weight: 700;
+    }
+    .card ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      color: #fff;
+      font-size: 1em;
+      width: 100%;
+    }
+    .card ul li {
+      margin-bottom: 10px;
+      padding-left: 0;
+      position: relative;
+      font-weight: 500;
+    }
+    .card ul li:before {
+      content: "➔";
+      color: #00ffd5;
+      margin-right: 8px;
+      font-size: 1em;
+    }
+    .card a.apply-link {
+      display: inline-block;
+      margin-top: 18px;
+      color: #00ffd5;
+      font-weight: bold;
+      text-decoration: underline;
+      font-size: 1.1em;
+      background: rgba(0,255,213,0.08);
+      padding: 8px 18px;
+      border-radius: 8px;
+      transition: background 0.2s, color 0.2s;
+    }
+    .card a.apply-link:hover {
+      background: #00ffd5;
+      color: #222;
+    }
+    .colleges-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      justify-content: center;
+      margin-top: 24px;
+    }
+    .college-card {
+      background: rgba(0,255,213,0.13);
+      border-radius: 12px;
+      padding: 16px 12px;
+      min-width: 200px;
+      max-width: 260px;
+      color: #fff;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.13);
+      margin-bottom: 12px;
+      border: 1.5px solid #00ffd5;
+    }
+    .college-card h3 {
+      color: #00ffd5;
+      margin-bottom: 8px;
+      font-size: 1.1em;
+      text-align: center;
+      font-weight: 700;
+    }
+    .links a {
+      display: block;
+      color: #00ffd5;
+      font-weight: bold;
+      text-decoration: underline;
+      margin: 10px 0;
+      transition: color 0.2s;
+    }
+    .links a:hover {
+      color: yellow;
+    }
+    @media (max-width: 900px) {
+      .container { padding: 12px; }
+      .card-list { gap: 16px; flex-direction: column; }
+      .card { min-width: 90vw; max-width: 95vw; }
+      .colleges-list { gap: 12px; flex-direction: column; }
+      .college-card { min-width: 90vw; max-width: 95vw; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="resources.html">Resources</a>
+
+  </nav>
+  <div class="container">
+    <h1>After Intermediate - Choose Your Best Path</h1>
+    <div class="card-list">
+      <div class="card" id="btech">
+        <h2>B.Tech Branches</h2>
+        <ul>
+          <li>Computer Science Engineering (CSE)</li>
+          <li>Artificial Intelligence and Data Science</li>
+          <li>Electronics and Communication (ECE)</li>
+          <li>Mechanical Engineering</li>
+          <li>Civil Engineering</li>
+          <li>Electrical and Electronics (EEE)</li>
+        </ul>
+        <a class="apply-link" href="https://eamcet.tsche.ac.in/" target="_blank">
+          Apply for EAMCET (Engineering Entrance)
+        </a>
+      </div>
+      <div class="card" id="degree">
+        <h2>Degree Groups</h2>
+        <ul>
+          <li>B.Sc (MPC, BZC, MSCs)</li>
+          <li>B.Com (General / Computer / Taxation)</li>
+          <li>B.A (Economics, History, Political Science)</li>
+          <li>BBA (Business Administration)</li>
+          <li>BCA (Computer Applications)</li>
+        </ul>
+      </div>
+      <div class="card" id="jobs">
+        <h2>Career Opportunities</h2>
+        <h3 style="color:#00ffd5;">After B.Tech:</h3>
+        <ul>
+          <li>Software Developer / Web Developer</li>
+          <li>AI/ML Engineer / Data Analyst</li>
+          <li>Junior Engineer in Government Sector</li>
+          <li>IT & Core Sector Jobs</li>
+        </ul>
+        <h3 style="color:#00ffd5;">After Degree:</h3>
+        <ul>
+          <li>Bank Exams (Clerk, PO)</li>
+          <li>Group Exams / SSC / UPSC</li>
+          <li>Accountant / Data Entry / Sales</li>
+          <li>Teaching (after PG or B.Ed)</li>
+        </ul>
+      </div>
+    </div>
+    <h2 style="color:#00ffd5; text-align:center; margin-top:40px;" id="colleges">Top Colleges</h2>
+    <div class="colleges-list">
+      <div class="college-card">
+        <h3>B.Tech Colleges</h3>
+        IIT Hyderabad, NIT Warangal, JNTU Hyderabad, VIT, BITS Pilani, Osmania Engineering College
+      </div>
+      <div class="college-card">
+        <h3>Degree Colleges</h3>
+        Loyola College Hyderabad, Nizam College, St. Xavier’s College, Fergusson College, Osmania University
+      </div>
+    </div>
+    <h2 style="color:#00ffd5; text-align:center; margin-top:40px;" id="guidance">Student Guidance (YouTube)</h2>
+    <div class="links" style="text-align:center;">
+      <a href="https://www.youtube.com/watch?v=XLXQdJABjCo" target="_blank">What After Inter? (Telugu Career Guidance)</a>
+      <a href="https://www.youtube.com/watch?v=BS9H2WztkL4" target="_blank">Degree vs Engineering - Which is Better?</a>
+    </div>
+  </div>
+  <!-- Firebase Auth gating -->
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+  <script src="auth.js"></script>
+  <script>requireAuth();</script>
+
+</body>
+</html>

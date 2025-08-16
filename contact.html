@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us - NEXT STEP</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Montserrat', sans-serif;
+      background-image: url('https://images.unsplash.com/photo-1521791055366-0d553872125f?auto=format&fit=crop&w=1950&q=80');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      min-height: 100vh;
+      color: #fff;
+    }
+
+    nav {
+      background: rgba(0, 0, 0, 0.7);
+      padding: 18px 36px;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      gap: 28px;
+      border-bottom: 2px solid #00ffd5;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.1em;
+      transition: color 0.3s;
+      position: relative;
+    }
+
+    nav a.active,
+    nav a:hover {
+      color: #00ffd5;
+      text-shadow: 0 0 8px #00ffd5;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      position: relative;
+    }
+
+    nav li {
+      position: relative;
+    }
+
+    nav ul ul {
+      display: none;
+      position: absolute;
+      top: 35px;
+      left: -20px;
+      background: rgba(0, 0, 0, 0.9);
+      padding: 10px 0;
+      border-radius: 8px;
+    }
+
+    nav ul ul li {
+      width: 150px;
+      text-align: center;
+    }
+
+    nav ul ul li a {
+      display: block;
+      padding: 10px 0;
+    }
+
+    /* Show dropdown using JavaScript toggle */
+    nav li.show-dropdown > ul {
+      display: block;
+    }
+
+    .contact-container {
+      max-width: 500px;
+      margin: 60px auto;
+      background: rgba(0, 0, 0, 0.6);
+      border-radius: 18px;
+      padding: 36px;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+      border: 2px solid #00ffd5;
+    }
+
+    h1 {
+      text-align: center;
+      color: #00ffd5;
+      font-size: 2.2em;
+      margin-bottom: 8px;
+      font-weight: 700;
+    }
+
+    .sub-heading {
+      text-align: center;
+      color: #fff;
+      font-size: 1em;
+      margin-bottom: 24px;
+      opacity: 0.85;
+    }
+
+    .contact-form label {
+      display: block;
+      margin-top: 18px;
+      font-weight: 500;
+      color: #00ffd5;
+    }
+
+    .contact-form input,
+    .contact-form select,
+    .contact-form textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: none;
+      margin-bottom: 12px;
+      font-size: 1em;
+      background: rgba(218, 218, 223, 0.2);
+      color: #fff;
+      font-family: inherit;
+    }
+
+    .contact-form textarea {
+      min-height: 80px;
+      resize: vertical;
+    }
+
+    .contact-form button {
+      width: 100%;
+      padding: 12px 0;
+      background: linear-gradient(90deg, #00ffd5, #00bfff);
+      color: #000;
+      font-weight: bold;
+      font-size: 1.1em;
+      border: none;
+      border-radius: 8px;
+      margin-top: 16px;
+      cursor: pointer;
+    }
+
+    .contact-info {
+      margin-top: 32px;
+      background: rgba(0, 255, 213, 0.09);
+      border-radius: 12px;
+      padding: 18px 14px;
+      color: #fff;
+      border: 1.5px solid #00ffd5;
+    }
+
+    .contact-info h2 {
+      color: #00ffd5;
+      text-align: center;
+      margin-bottom: 12px;
+    }
+
+    .contact-info p {
+      margin: 6px 0;
+      color: #fff;
+      font-size: 0.95em;
+    }
+
+    @media (max-width: 600px) {
+      .contact-container {
+        margin: 20px;
+        padding: 20px;
+      }
+
+      nav {
+        padding: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+    }
+  </style>
+
+  <script>
+    // JS MODIFIED — Dropdown delay behavior
+    let dropdownTimeout;
+
+    function toggleDropdown(event) {
+      event.preventDefault();
+      const parentLi = event.target.closest("li");
+
+      // Toggle dropdown on click
+      parentLi.classList.toggle("show-dropdown");
+
+      // Clear any existing timeout
+      clearTimeout(dropdownTimeout);
+
+      // Auto-hide dropdown after 3 seconds
+      dropdownTimeout = setTimeout(() => {
+        parentLi.classList.remove("show-dropdown");
+      }, 3000); // 3 seconds
+    }
+
+    function delayedRedirect(page) {
+      setTimeout(() => {
+        window.location.href = page;
+      }, 500); // delay for smooth transition
+    }
+  </script>
+</head>
+<body>
+  <!-- NAVIGATION -->
+  <nav>
+    <ul style="display: flex; gap: 28px; align-items: center;">
+      <li><a href="index.html"></a>HOme</li>
+      <li>
+        <a href="#" onclick="toggleDropdown(event)">Resources ▾</a>
+        <ul>
+          <li><a href="#" onclick="delayedRedirect('diploma.html')">Diploma</a></li>
+          <li><a href="#" onclick="delayedRedirect('inter.html')">Inter</a></li>
+          <li><a href="#" onclick="delayedRedirect('degree.html')">Degree</a></li>
+          <li><a href="#" onclick="delayedRedirect('btech.html')">BTech</a></li>
+        </ul>
+      </li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="contact-container">
+    <h1>Contact Us</h1>
+    <p class="sub-heading"><b>Have a question or suggestion? Reach out to us!</b></p>
+
+    <form class="contact-form">
+      <label for="name">Your Name:</label>
+      <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+      <label for="query-type">What is your query about?</label>
+      <select id="query-type" name="query-type">
+        <option value="courses">Courses</option>
+        <option value="exams">Exams</option>
+        <option value="career">Career Guidance</option>
+        <option value="other">Other</option>
+      </select>
+
+      <label for="message">Your Message / Feedback:</label>
+      <textarea id="message" name="message" placeholder="Write your feedback or query here..." required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+
+    <div class="contact-info">
+      <h2>Other Ways to Reach Us:</h2>
+      <p><strong>Email:</strong> support@careerpath.com</p>
+      <p><strong>Phone:</strong> +91 98765 43210</p>
+      <p><strong>Address:</strong> 2nd Floor, Student Plaza, Hyderabad, India</p>
+    </div>
+  </div>
+  <!-- Firebase Auth gating -->
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+  <script src="auth.js"></script>
+  <script>requireAuth();</script>
+
+</body>
+</html>
