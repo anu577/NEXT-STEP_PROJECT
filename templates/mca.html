@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXT STEP – MCA Careers Guide</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #0d1b2a, #1b263b, #415a77);
+      color: #fff;
+      min-height: 100vh;
+    }
+
+    header {
+      position: relative;
+      background: url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1400&q=80') no-repeat center/cover;
+      height: 250px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    header::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.6);
+    }
+
+    header h1 {
+      position: relative;
+      font-size: 2.8rem;
+      font-weight: 600;
+      color: #ffd166;
+      z-index: 1;
+    }
+
+    h2.section-title {
+      text-align: center;
+      margin: 40px 0 20px;
+      font-size: 2rem;
+      color: #fcbf49;
+      text-shadow: 0 0 10px rgba(255,209,102,0.7);
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 20px;
+      padding: 25px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 40px rgba(0,0,0,0.6);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      font-size: 1.6rem;
+      color: #ffd166;
+    }
+
+    .card p, .card li {
+      font-size: 1rem;
+      color: #f1f1f1;
+      line-height: 1.5;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul li {
+      margin: 8px 0;
+    }
+
+    a {
+      color: #ffb5a7;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    a:hover {
+      color: #ffd166;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0,0,0,0.6);
+      font-size: 0.9rem;
+      margin-top: 40px;
+      color: #ccc;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>💻 NEXT STEP – MCA Careers Guide</h1>
+  </header>
+
+  <!-- About MCA -->
+  <h2 class="section-title">ℹ About MCA</h2>
+  <div class="container">
+    <div class="card">
+      <h3>Why Choose MCA?</h3>
+      <p>
+        Master of Computer Applications (MCA) is a postgraduate program designed to train students in advanced computer science, software development, and IT management.  
+      </p>
+      <p>
+        MCA graduates can work as software developers, system analysts, data scientists, network engineers, and IT consultants in top tech companies.  
+      </p>
+    </div>
+  </div>
+
+  <!-- Specializations -->
+  <h2 class="section-title">📘 Popular Specializations</h2>
+  <div class="container">
+    <div class="card">
+      <h3>Core Specializations</h3>
+      <ul>
+        <li>MCA in Software Development</li>
+        <li>MCA in Systems Management</li>
+        <li>MCA in Networking</li>
+        <li>MCA in Database Management</li>
+        <li>MCA in Programming Languages</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Emerging Fields</h3>
+      <ul>
+        <li>MCA in Data Science</li>
+        <li>MCA in Artificial Intelligence</li>
+        <li>MCA in Cybersecurity</li>
+        <li>MCA in Cloud Computing</li>
+        <li>MCA in Mobile App Development</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Entrance Exams -->
+  <h2 class="section-title">📝 Entrance Exams</h2>
+  <div class="container">
+    <div class="card">
+      <h3>Top Exams for MCA</h3>
+      <ul>
+        <li><a href="https://jeemain.nta.nic.in/" target="_blank">NIMCET – NIT MCA Common Entrance Test</a></li>
+        <li><a href="https://www.tancet.annauniv.edu/" target="_blank">TANCET – Tamil Nadu Common Entrance Test</a></li>
+        <li><a href="https://mahaonline.gov.in/" target="_blank">MAH MCA CET – Maharashtra MCA Entrance</a></li>
+        <li><a href="https://upsee.nic.in/" target="_blank">UPCET (Formerly UPSEE)</a></li>
+        <li><a href="https://cetcell.mahacet.org/" target="_blank">State-Level CETs</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Career Options -->
+  <h2 class="section-title">💼 Career Opportunities</h2>
+  <div class="container">
+    <div class="card">
+      <h3>Top Career Roles</h3>
+      <ul>
+        <li>Software Developer</li>
+        <li>System Analyst</li>
+        <li>Data Scientist</li>
+        <li>Network Engineer</li>
+        <li>Database Administrator</li>
+        <li>Cybersecurity Specialist</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Industries Hiring</h3>
+      <ul>
+        <li>Information Technology (IT)</li>
+        <li>Banking & Finance</li>
+        <li>Telecom</li>
+        <li>E-commerce</li>
+        <li>Government & Public Sector</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Top Colleges -->
+  <h2 class="section-title">🏫 Top Colleges for MCA</h2>
+  <div class="container">
+    <div class="card">
+      <h3>Best Institutes</h3>
+      <ul>
+        <li>National Institutes of Technology (NITs)</li>
+        <li>University of Hyderabad</li>
+        <li>JNU – Jawaharlal Nehru University</li>
+        <li>Banaras Hindu University (BHU)</li>
+        <li>BIT Mesra, Ranchi</li>
+        <li>VIT, SRM, and other top private universities</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 NEXT STEP | Guiding Students to Success
+  </footer>
+
+</body>
+</html>

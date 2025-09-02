@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXT STEP – B.Tech Detailed Guide</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #0f0f1a, #1a1a40, #2d1f4d);
+      color: #fff;
+      min-height: 100vh;
+    }
+
+    header {
+      position: relative;
+      background: url('https://images.unsplash.com/photo-1581090700227-4c4d0c0e5d57?ixlib=rb-4.0.3&auto=format&fit=crop&w=1400&q=80') no-repeat center/cover;
+      height: 250px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    header::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.6);
+    }
+
+    header h1 {
+      position: relative;
+      font-size: 2.8rem;
+      font-weight: 600;
+      color: #ffd700;
+      z-index: 1;
+    }
+
+    h2.section-title {
+      text-align: center;
+      margin: 40px 0 20px;
+      font-size: 2rem;
+      color: #ffebcd;
+      text-shadow: 0 0 10px rgba(255,215,0,0.7);
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 20px;
+      padding: 25px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 40px rgba(0,0,0,0.6);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      font-size: 1.6rem;
+      color: #ffd700;
+    }
+
+    .card p, .card li {
+      font-size: 1rem;
+      color: #f1f1f1;
+      line-height: 1.5;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul li {
+      margin: 8px 0;
+    }
+
+    a {
+      color: #ffd7b5;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    a:hover {
+      color: #ffd700;
+    }
+
+    .dropdown-container {
+      text-align: center;
+      margin: 50px 0;
+    }
+
+    select {
+      padding: 12px 20px;
+      border-radius: 12px;
+      border: none;
+      font-size: 1rem;
+      font-family: inherit;
+      background: linear-gradient(135deg, #ffd700, #ff69b4, #f5deb3);
+      color: #111;
+      font-weight: bold;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    select:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 15px rgba(255,215,0,0.8);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0,0,0,0.6);
+      font-size: 0.9rem;
+      margin-top: 40px;
+      color: #ccc;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>💻 NEXT STEP – B.Tech Detailed Guide</h1>
+  </header>
+
+  <!-- About B.Tech -->
+  <h2 class="section-title">ℹ️ About B.Tech</h2>
+  <div class="container">
+    <div class="card">
+      <h3>What is B.Tech?</h3>
+      <p>
+        B.Tech (Bachelor of Technology) is a 4-year undergraduate program that focuses on applied engineering and technology.  
+        It is one of the most popular choices among MPC students and offers specializations across different fields.  
+      </p>
+      <p>
+        The program blends theory and practical knowledge, preparing students for innovation, research, and technical careers globally.
+      </p>
+    </div>
+  </div>
+
+  <!-- Specializations -->
+  <h2 class="section-title">⚡ Popular B.Tech Specializations</h2>
+  <div class="container">
+    <div class="card">
+      <h3>Core Engineering</h3>
+      <ul>
+        <li>Computer Science Engineering (CSE)</li>
+        <li>Electronics & Communication (ECE)</li>
+        <li>Electrical & Electronics (EEE)</li>
+        <li>Mechanical Engineering</li>
+        <li>Civil Engineering</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Emerging Technologies</h3>
+      <ul>
+        <li>Artificial Intelligence (AI)</li>
+        <li>Data Science</li>
+        <li>Cyber Security</li>
+        <li>Internet of Things (IoT)</li>
+        <li>Robotics & Automation</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Other Branches</h3>
+      <ul>
+        <li>Biotechnology</li>
+        <li>Chemical Engineering</li>
+        <li>Mining & Metallurgy</li>
+        <li>Petroleum Engineering</li>
+        <li>Aerospace Engineering</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Entrance Exams -->
+  <h2 class="section-title">📝 Entrance Exams for B.Tech</h2>
+  <div class="container">
+    <div class="card">
+      <h3>National Level</h3>
+      <ul>
+        <li><a href="https://jeemain.nta.nic.in" target="_blank">JEE Main</a></li>
+        <li><a href="https://jeeadv.ac.in" target="_blank">JEE Advanced</a></li>
+        <li><a href="https://bitsadmission.com" target="_blank">BITSAT</a></li>
+        <li><a href="https://viteee.vit.ac.in" target="_blank">VITEEE</a></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>State Level</h3>
+      <ul>
+        <li><a href="https://eamcet.tsche.ac.in" target="_blank">TS EAMCET</a></li>
+        <li><a href="https://cets.apsche.ap.gov.in/EAPCET" target="_blank">AP EAMCET</a></li>
+        <li>KCET, WBJEE, MHT CET and more…</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Career Scope -->
+  <h2 class="section-title">🎯 Career Scope After B.Tech</h2>
+  <div class="container">
+    <div class="card">
+      <h3>Higher Studies</h3>
+      <ul>
+        <li>M.Tech / ME</li>
+        <li>MBA (Management)</li>
+        <li>MS Abroad</li>
+        <li>Research & PhD</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Career Options</h3>
+      <ul>
+        <li>Software Engineer / Developer</li>
+        <li>Data Scientist / Analyst</li>
+        <li>Electronics / Core Engineer</li>
+        <li>Government & PSU Jobs</li>
+        <li>Startups & Entrepreneurship</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Dropdown -->
+  <div class="dropdown-container">
+    <select onchange="location = this.value;">
+      <option value="#">-- Explore Other Guides --</option>
+      <option value="mpc.html">MPC</option>
+      <option value="bipc.html">BiPC</option>
+      <option value="cec.html">CEC</option>
+      <option value="mec.html">MEC</option>
+      <option value="hec.html">HEC</option>
+      <option value="vocational.html">Vocational</option>
+    </select>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 NEXT STEP | Guiding Students to Success
+  </footer>
+
+</body>
+</html>

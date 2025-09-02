@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NEXT STEP</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      overflow: hidden;
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.85)),
+        url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKQ4N16tvP722S5mgdoBwiGM6kKVfMSAcNdQ&s')
+        no-repeat center center/cover;
+    }
+
+    h1 {
+      font-size: clamp(2.8rem, 6vw, 4.2rem);
+      font-weight: 800;
+      letter-spacing: 2px;
+      color: #ffdd99;
+      text-transform: uppercase;
+      text-shadow: 0 6px 30px rgba(0,0,0,0.6);
+      animation: fadeInDown 1.4s ease both;
+    }
+
+    .quote {
+      margin: 20px auto 40px;
+      max-width: 650px;
+      font-size: 1.2rem;
+      font-weight: 400;
+      font-style: italic;
+      line-height: 1.6;
+      color: #f2f2f2;
+      animation: fadeIn 2s ease both;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 16px 40px;
+      background: linear-gradient(90deg, #ffdd99, #f7c65c);
+      color: #111;
+      font-weight: 800;
+      font-size: 1.15rem;
+      border-radius: 14px;
+      text-decoration: none;
+      box-shadow: 0 8px 25px rgba(247,198,92,0.3);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      animation: fadeInUp 1.6s ease both;
+    }
+    .btn:hover {
+      transform: scale(1.08);
+      box-shadow: 0 14px 40px rgba(247,198,92,0.4);
+    }
+
+    footer {
+      position: absolute;
+      bottom: 15px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #ccc;
+      font-style: italic;
+    }
+
+    /* Contact Us navbar top-right */
+    .contact-nav {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      background: #ffdd99;
+      color: #111;
+      font-weight: 800;
+      padding: 12px 22px;
+      border-radius: 12px;
+      text-decoration: none;
+      box-shadow: 0 6px 18px rgba(255, 221, 153, 0.4);
+      transition: all 0.3s ease;
+    }
+    .contact-nav:hover {
+      background: #f7c65c;
+      transform: scale(1.08);
+      box-shadow: 0 10px 30px rgba(247,198,92,0.6);
+    }
+
+    /* Animations */
+    @keyframes fadeInDown {
+      0% { opacity: 0; transform: translateY(-40px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeInUp {
+      0% { opacity: 0; transform: translateY(40px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <main>
+    <h1>NEXT STEP</h1>
+    <p class="quote">"Your future begins with a single step. Let us guide you toward the right path."</p>
+    <a href="resorces.html" class="btn" id="getStarted">Get Started</a>
+  </main>
+
+  <!-- Contact Us navbar -->
+  <a href="contact.html" class="contact-nav">Contact Us</a>
+
+  <footer>
+    ✨ Created by Team NEXT STEP – Empowering Your Journey ✨
+  </footer>
+
+</body>
+</html>

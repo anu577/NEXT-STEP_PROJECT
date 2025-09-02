@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXT STEP</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to right, #141e30, #243b55);
+      color: #fff;
+      padding: 30px;
+    }
+    h1 {
+      text-align: center;
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: #ffdd99;
+    }
+    p.quote {
+      text-align: center;
+      font-style: italic;
+      margin: 25px 0;
+      color: #ccc;
+    }
+
+    /* Card Container */
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+      margin-bottom: 50px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 25px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      backdrop-filter: blur(8px);
+      transition: transform 0.3s ease;
+    }
+    .card:hover { transform: translateY(-8px); }
+
+    .card h2 {
+      margin-bottom: 10px;
+      font-size: 1.5rem;
+      color: #ffdd99;
+    }
+    .card small {
+      display: block;
+      margin-bottom: 15px;
+      color: #aaa;
+      font-style: italic;
+      font-size: 0.85rem;
+    }
+
+    /* Dropdown */
+    .dropdown {
+      margin-top: 10px;
+      position: relative;
+    }
+    .dropbtn {
+      width: 100%;
+      padding: 12px;
+      background: #ffdd99;
+      color: #333;
+      font-weight: 600;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      top: 110%;
+      left: 0;
+      right: 0;
+      background: #fff;
+      color: #333;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+      z-index: 10;
+    }
+    .dropdown-content a {
+      display: block;
+      padding: 10px;
+      text-decoration: none;
+      color: #333;
+      transition: background 0.3s;
+    }
+    .dropdown-content a:hover { background: #f1f1f1; }
+
+    footer {
+      margin-top: 50px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Resources Section -->
+  <h1>🌟 NEXT STEP</h1>
+  <p class="quote">"Education is the passport to the future, for tomorrow belongs to those who prepare today."</p>
+
+  <!-- First 5 Cards -->
+  <div class="card-container">
+    <div class="card">
+      <h2>After 10th</h2>
+      <small>"Your future starts with your first step."</small>
+      <p>Choose your path after 10th class.</p>
+      <div class="dropdown">
+        <button class="dropbtn">Courses</button>
+        <div class="dropdown-content">
+          <a href="iinter.html">Intermediate</a>
+          <a href="diploma.html">Diploma</a>
+          <a href="itt.html">ITI</a>
+          <a href="commerce.html">Commerce</a>
+          <a href="arts.html">Arts/Humanities</a>
+          <a href="vacational.html">Vocational Courses</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>After Inter</h2>
+      <small>"Intermediate is the bridge to your dreams."</small>
+      <p>Pick the right career-oriented courses.</p>
+      <div class="dropdown">
+        <button class="dropbtn">Courses</button>
+        <div class="dropdown-content">
+          <a href="BTECH.html">BTECH</a>
+          <a href="degree.html">DEGREE</a>
+          <a href="brach.html">BARCH</a>
+          <a href="defence.html">DEFENCE</a>
+          <a href="mbbs.html">MBBS</a>
+          <a href="bsc.html">BSC</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>After Degree</h2>
+      <small>"Graduation is only the beginning of learning."</small>
+      <p>Pursue higher studies or professional careers.</p>
+      <div class="dropdown">
+        <button class="dropbtn">Options</button>
+        <div class="dropdown-content">
+          <a href="mba.html">MBA</a>
+          <a href="msc.html">M.Sc</a>
+          <a href="mca.html">MCA</a>
+          <a href="mcom.html">M.Com</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>After B.Tech</h2>
+      <small>"Engineering is the foundation, your journey builds on it."</small>
+      <p>Explore higher studies and career opportunities.</p>
+      <div class="dropdown">
+        <button class="dropbtn">Paths</button>
+        <div class="dropdown-content">
+          <a href="mtech.html">M.Tech</a>
+          <a href="msc.html">M.Sc</a>
+          <a href="mba.html">MBA</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>After Diploma</h2>
+      <small>"Skills today build careers tomorrow."</small>
+      <p>Continue your studies or step into industries.</p>
+      <div class="dropdown">
+        <button class="dropbtn">Options</button>
+        <div class="dropdown-content">
+          <a href="btechh.html">BTECH</a>
+          <a href="bsc.html">B.SC</a>
+          <a href="bba.html">BBA</a>
+        </div>
+      </div>
+    </div>
+  </div><BR>
+    <BR>
+      <BR>
+        <BR>
+
+  <!-- Competitive Exams Quote -->
+  <h1>🏆 Competitive Exams</h1>
+  <p class="quote">"Competitive exams are not just tests of knowledge, but challenges that build determination, patience, and success."</p>
+
+  <!-- Competitive Exams Cards -->
+  <div class="card-container">
+    <!-- After 10th -->
+    <div class="card">
+      <h2>After 10th</h2>
+      <small>"Start early, aim high."</small>
+      <p>Exams you can attempt after 10th.</p>
+      <div class="dropdown">
+        <button class="dropbtn">Exams</button>
+        <div class="dropdown-content">
+          <a href="https://scholarships.gov.in/" target="_blank">National Scholarship Portal</a>
+          <a href="https://ntseexam.ncert.gov.in/" target="_blank">NTSE (National Talent Search)</a>
+          <a href="https://navodaya.gov.in/" target="_blank">Navodaya Vidyalaya Entrance</a>
+          <a href="https://sainikschool.ncog.gov.in/" target="_blank">Sainik School Entrance</a>
+          <a href="https://olympiads.hbcse.tifr.res.in/" target="_blank">Science/Math Olympiads</a>
+          <a href="https://schooleducation.ap.gov.in/" target="_blank">Polytechnic Entrance (State Board)</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- After Inter -->
+    <div class="card">
+      <h2>After Inter</h2>
+      <small>"Intermediate is the stepping stone."</small>
+      <p>Competitive exams after Intermediate.</p>
+      <div class="dropdown">
+        <button class="dropbtn">Exams</button>
+        <div class="dropdown-content">
+          <a href="https://jeemain.nta.ac.in/" target="_blank">JEE Main</a>
+          <a href="https://neet.nta.nic.in/" target="_blank">NEET</a>
+          <a href="https://eamcet.tsche.ac.in/" target="_blank">TS EAMCET</a>
+          <a href="https://apeamcet.nic.in/" target="_blank">AP EAMCET</a>
+          <a href="https://consortiumofnlus.ac.in/" target="_blank">CLAT (Law)</a>
+          <a href="https://nda.nic.in/" target="_blank">NDA (Defence)</a>
+          <a href="https://icai.org/post.html?post_id=15936" target="_blank">CA Foundation</a>
+          <a href="https://nift.ac.in/admissions" target="_blank">NIFT Entrance</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- After Degree -->
+    <div class="card">
+      <h2>After Degree</h2>
+      <small>"Knowledge opens competitive doors."</small>
+      <p>Exams after graduation.</p>
+      <div class="dropdown">
+        <button class="dropbtn">Exams</button>
+        <div class="dropdown-content">
+          <a href="https://upsc.gov.in/" target="_blank">UPSC Civil Services</a>
+          <a href="https://ssc.nic.in/" target="_blank">SSC CGL</a>
+          <a href="https://ibps.in/" target="_blank">IBPS Bank Exams</a>
+          <a href="https://rrbcdg.gov.in/" target="_blank">Railway RRB</a>
+          <a href="https://psc.ap.gov.in/" target="_blank">APPSC</a>
+          <a href="https://tspsc.gov.in/" target="_blank">TSPSC</a>
+          <a href="https://afcat.cdac.in/" target="_blank">AFCAT (Air Force)</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- After B.Tech -->
+    <div class="card">
+      <h2>After B.Tech</h2>
+      <small>"Engineers excel everywhere."</small>
+      <p>Exams to shape your future.</p>
+      <div class="dropdown">
+        <button class="dropbtn">Exams</button>
+        <div class="dropdown-content">
+          <a href="https://gate.iitkgp.ac.in/" target="_blank">GATE</a>
+          <a href="https://upsc.gov.in/engineering-services-examination" target="_blank">IES</a>
+          <a href="https://iimcat.ac.in/" target="_blank">CAT</a>
+          <a href="https://www.ets.org/gre" target="_blank">GRE</a>
+          <a href="https://www.ets.org/toefl" target="_blank">TOEFL</a>
+          <a href="https://ielts.org/" target="_blank">IELTS</a>
+          <a href="https://isro.gov.in/Careers" target="_blank">ISRO Recruitment</a>
+          <a href="https://drdo.gov.in/careers" target="_blank">DRDO Recruitment</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- After Diploma -->
+    <div class="card">
+      <h2>After Diploma</h2>
+      <small>"Skill + exam = opportunities."</small>
+      <p>Competitive exams after diploma.</p>
+      <div class="dropdown">
+        <button class="dropbtn">Exams</button>
+        <div class="dropdown-content">
+          <a href="https://dte.ap.gov.in/" target="_blank">Lateral Entry CET (AP)</a>
+          <a href="https://dte.telangana.gov.in/" target="_blank">Lateral Entry CET (TS)</a>
+          <a href="https://ssc.nic.in/" target="_blank">SSC JE</a>
+          <a href="https://rrbcdg.gov.in/" target="_blank">Railway JE</a>
+          <a href="https://apprenticeshipindia.gov.in/" target="_blank">Apprenticeship Portal</a>
+          <a href="https://joinindianarmy.nic.in/" target="_blank">Defence Recruitments</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>✨ Created by Team NEXT STEP – Guiding Every Student to Success ✨</footer>
+
+  <script>
+    // Dropdown click logic
+    document.querySelectorAll('.dropbtn').forEach(button => {
+      button.addEventListener('click', function(e) {
+        e.stopPropagation();
+        let dropdown = this.nextElementSibling;
+
+        // close other dropdowns
+        document.querySelectorAll('.dropdown-content').forEach(dc => {
+          if (dc !== dropdown) dc.style.display = "none";
+        });
+
+        // toggle clicked one
+        dropdown.style.display = dropdown.style.display === "block" ? "none" : "block";
+      });
+    });
+
+    // Close when clicking outside
+    document.addEventListener('click', () => {
+      document.querySelectorAll('.dropdown-content').forEach(dc => dc.style.display = "none");
+    });
+  </script>
+</body>
+</html>

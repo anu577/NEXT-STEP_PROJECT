@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXT STEP – CEC Detailed Guide</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    /* General Reset */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #0d0d2b, #1a0033);
+      color: #f1f1f1;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      background: url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=2940&auto=format&fit=crop') no-repeat center/cover;
+      position: relative;
+      height: 50vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    header::after {
+      content: "";
+      position: absolute; inset: 0; background: rgba(0,0,0,0.6);
+    }
+
+    header h1 { position: relative; color: #ffd700; font-size: 3rem; z-index: 1; }
+
+    /* Section styling */
+    section { padding: 3rem 2rem; text-align: center; }
+
+    h2 { color: #ffd700; margin-bottom: 1.5rem; font-size: 2rem; }
+
+    /* Cards Grid */
+    .grid, .container { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; padding: 1rem 0; }
+
+    .card {
+      background: rgba(255,255,255,0.1);
+      border-radius: 20px;
+      padding: 1.5rem;
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,0.1);
+      transition: transform .3s, box-shadow .3s;
+    }
+
+    .card:hover { transform: translateY(-10px); box-shadow: 0 8px 20px rgba(0,0,0,0.5); }
+
+    ul { text-align: left; margin-top: 1rem; padding-left: 1.2rem; }
+    ul li { margin: 0.4rem 0; }
+
+    /* Dropdown */
+    .dropdown-container { margin: 3rem auto; text-align: center; }
+
+    select {
+      padding: 0.8rem 1.2rem; border-radius: 25px; border: none; font-size: 1rem; font-weight: bold; cursor: pointer;
+      background: linear-gradient(90deg, #ffd700, #ff69b4, #f5deb3); color: #222; transition: all .3s ease;
+    }
+    select:hover { box-shadow: 0 0 15px rgba(255,215,0,0.8); }
+
+    /* Footer */
+    footer { text-align: center; padding: 1rem; background: rgba(0,0,0,0.4); margin-top: 2rem; font-size: .9rem; }
+
+    a { color: #ffd700; text-decoration: none; }
+    a:hover { text-shadow: 0 0 5px #ffd700; }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>NEXT STEP – CEC Detailed Guide</h1>
+  </header>
+
+  <!-- About CEC -->
+  <section>
+    <h2>About CEC</h2>
+    <div class="card">
+      <p>CEC stands for <b>Commerce, Economics, Civics</b>.
+      It is ideal for students interested in business, finance, policy, entrepreneurship, governance, and the social sciences.
+      Popular pathways include B.Com, BBA, BA (Economics/Political Science), integrated law programs, chartered accountancy, and careers in banking, taxation, corporate governance, and public administration.</p>
+    </div>
+  </section>
+
+  <!-- Subjects & Syllabus -->
+  <section>
+    <h2>Subjects & Syllabus Overview</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Commerce</h3>
+        <ul>
+          <li>Accountancy (Financial & Cost)</li>
+          <li>Business Studies / Business Organization</li>
+          <li>Taxation Basics & Auditing Concepts</li>
+          <li>Entrepreneurship & Business Law (basics)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Economics</h3>
+        <ul>
+          <li>Micro & Macro Economics</li>
+          <li>Indian Economy & Development</li>
+          <li>Statistics for Economics</li>
+          <li>Public Finance & Policy</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Civics</h3>
+        <ul>
+          <li>Political Science & Public Administration</li>
+          <li>Indian Constitution & Governance</li>
+          <li>International Relations (basics)</li>
+          <li>Civil Society & Rights</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Exams After CEC -->
+  <section>
+    <h2>📝 Exams After CEC</h2>
+    <div class="container">
+      <div class="card">
+        <h3>Commerce & Accounting</h3>
+        <ul>
+          <li><a href="https://www.icai.org/" target="_blank">CA Foundation (ICAI)</a></li>
+          <li><a href="https://icmai.in/" target="_blank">CMA Foundation (ICMAI)</a></li>
+          <li><a href="https://www.icsi.edu/" target="_blank">CSEET – Company Secretary (ICSI)</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Undergraduate Admissions</h3>
+        <ul>
+          <li><a href="https://cuet.samarth.ac.in" target="_blank">CUET-UG (Central Universities)</a></li>
+          <li><a href="https://www.npat.in/" target="_blank">NPAT (BBA/B.Com/BMS)</a></li>
+          <li><a href="https://www.ipmat.ac.in/" target="_blank">IPMAT (IIM Integrated Management)</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Law & Government</h3>
+        <ul>
+          <li><a href="https://consortiumofnlus.ac.in" target="_blank">CLAT (Law)</a></li>
+          <li><a href="https://tslawcet.org" target="_blank">LAWCET (State Law Entrance)</a></li>
+          <li><a href="https://ssc.nic.in" target="_blank">SSC, CHSL/CGL</a> & <a href="https://www.ibps.in" target="_blank">IBPS (Banking)</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dropdown -->
+  <div class="dropdown-container">
+    <select onchange="location = this.value;">
+      <option value="#">-- Explore After CEC --</option>
+      <option value="mpc.html">BA</option>
+      <option value="bipc.html">BBA</option>
+      <option value="hec.html">BBM</option>
+      <option value="mec.html">BALLAB</option>
+      <option value="vocational.html">BHM</option>
+    </select>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 NEXT STEP | Guiding Students to Success
+  </footer>
+
+</body>
+</html>

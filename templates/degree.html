@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEXT STEP – Degree Detailed Guide</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      /* 🌌 Dark Gradient Background */
+      background: linear-gradient(135deg, #0f0f1a, #1a1a40, #2d1f4d);
+      color: #fff;
+      min-height: 100vh;
+    }
+
+    header {
+      position: relative;
+      background: url('https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=1400&q=80') no-repeat center/cover;
+      height: 250px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    header::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.6);
+    }
+
+    header h1 {
+      position: relative;
+      font-size: 2.8rem;
+      font-weight: 600;
+      color: #ffd700;
+      z-index: 1;
+    }
+
+    h2.section-title {
+      text-align: center;
+      margin: 40px 0 20px;
+      font-size: 2rem;
+      color: #ffebcd;
+      text-shadow: 0 0 10px rgba(255,215,0,0.7);
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+
+    /* ✨ Glass Card */
+    .card {
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 20px;
+      padding: 25px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 40px rgba(0,0,0,0.6);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      font-size: 1.6rem;
+      color: #ffd700;
+    }
+
+    .card p, .card li {
+      font-size: 1rem;
+      color: #f1f1f1;
+      line-height: 1.5;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul li {
+      margin: 8px 0;
+    }
+
+    a {
+      color: #ffd7b5;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    a:hover {
+      color: #ffd700;
+    }
+
+    /* 🌸 Elegant Dropdown */
+    .dropdown-container {
+      text-align: center;
+      margin: 30px 0 10px;
+    }
+
+    select {
+      padding: 12px 20px;
+      border-radius: 12px;
+      border: none;
+      font-size: 1rem;
+      font-family: inherit;
+      background: linear-gradient(135deg, #ffd700, #ff69b4, #f5deb3);
+      color: #111;
+      font-weight: bold;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    select:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 15px rgba(255,215,0,0.8);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0,0,0,0.6);
+      font-size: 0.9rem;
+      margin-top: 40px;
+      color: #ccc;
+    }
+
+    /* Small helper styles */
+    .badge {
+      display: inline-block;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(255, 215, 0, 0.15);
+      border: 1px solid rgba(255, 215, 0, 0.35);
+      color: #ffd700;
+      font-size: 0.85rem;
+      margin-bottom: 6px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>🎓 NEXT STEP – Degree Detailed Guide</h1>
+  </header>
+
+  <!-- Quick Switch Dropdown (optional navigation between pages) -->
+  <div class="dropdown-container">
+    <label for="pathSwitch" class="badge">Quick Switch</label><br />
+    <select id="pathSwitch" onchange="if(this.value) window.location.href=this.value">
+      <option value="degree.html">Degree (You are here)</option>
+      <option value="after10.html">After 10th</option>
+      <option value="inter.html">After Inter (MPC/CEC/HEC/etc.)</option>
+      <option value="diploma.html">Diploma</option>
+      <option value="btech.html">B.Tech / Engineering</option>
+      <option value="resources.html">Resources</option>
+    </select>
+  </div>
+
+  <!-- About Degree -->
+  <h2 class="section-title">ℹ️ About Degree</h2>
+  <div class="container">
+    <div class="card">
+      <h3>What is a Degree (Undergraduate)?</h3>
+      <p>
+        An undergraduate degree (usually 3–4 years) builds broad knowledge and employable skills.
+        Common options include <b>BA</b>, <b>BSc</b>, <b>BCom</b>, <b>BBA</b>, and <b>BCA</b>. Choosing the right
+        specialisation helps you prepare for jobs, higher studies, and competitive exams.
+      </p>
+      <p>
+        Admission may be <b>merit-based</b> (12th marks) or via <b>entrance exams</b> depending on the university/state.
+      </p>
+    </div>
+  </div>
+
+  <!-- Popular Streams & Sample Syllabus -->
+  <h2 class="section-title">📖 Popular Streams & Sample Subjects</h2>
+  <div class="container">
+    <div class="card">
+      <h3>BA (Arts & Humanities)</h3>
+      <ul>
+        <li>English / Telugu / Hindi / Languages</li>
+        <li>History / Political Science / Sociology</li>
+        <li>Psychology / Economics / Journalism</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>BSc (Science)</h3>
+      <ul>
+        <li>Maths / Physics / Chemistry</li>
+        <li>Computer Science / Data Science</li>
+        <li>Biotechnology / Microbiology / Electronics</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>BCom (Commerce)</h3>
+      <ul>
+        <li>Accounting / Taxation / Finance</li>
+        <li>Business Law / Auditing</li>
+        <li>Banking / Insurance / Economics</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>BBA (Management)</h3>
+      <ul>
+        <li>Marketing / Finance / HR</li>
+        <li>Business Analytics / Operations</li>
+        <li>Entrepreneurship / Strategy</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>BCA (Computer Applications)</h3>
+      <ul>
+        <li>Programming (C/C++/Java/Python)</li>
+        <li>DBMS / OS / Computer Networks</li>
+        <li>Web Dev / Cloud / AI Basics</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Admissions & Entrance -->
+  <h2 class="section-title">📝 Admissions & Entrance Pathways</h2>
+  <div class="container">
+    <div class="card">
+      <h3>Common UG Admissions</h3>
+      <ul>
+        <li><a href="https://cuet.samarth.ac.in" target="_blank">CUET-UG (Central Universities)</a></li>
+        <li>State/University Entrance Tests & Merit Lists</li>
+        <li>Autonomous / Deemed University Exams</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Specialised Admissions</h3>
+      <ul>
+        <li>Design: <a href="https://www.nid.edu" target="_blank">NID DAT</a>, <a href="https://www.uceed.iitb.ac.in" target="_blank">UCEED</a>, <a href="https://www.nift.ac.in" target="_blank">NIFT</a></li>
+        <li>Hotel Management: <a href="https://www.nta.ac.in" target="_blank">NCHM JEE (NTA)</a></li>
+        <li>Media & Mass Comm: University-specific tests</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Professional Tracks with Extra Prep</h3>
+      <ul>
+        <li>Chartered Accountancy (CA Foundation → Intermediate → Final)</li>
+        <li>Company Secretary (CS), Cost & Management Accounting (CMA)</li>
+        <li>Integrated Law (5-year BA LL.B / BBA LL.B via <a href="https://consortiumofnlus.ac.in" target="_blank">CLAT</a>)</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Skill Add-ons -->
+  <h2 class="section-title">🧩 Skill Add‑ons During Degree</h2>
+  <div class="container">
+    <div class="card">
+      <h3>Tech & Data</h3>
+      <ul>
+        <li>Programming (Python/JavaScript), Web & App Dev</li>
+        <li>Databases (SQL), Data Analysis (Excel/Power BI)</li>
+        <li>AI/ML Basics, Cloud Fundamentals</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Business & Communication</h3>
+      <ul>
+        <li>Digital Marketing, Excel for Finance</li>
+        <li>Presentation & Public Speaking</li>
+        <li>Internships, Hackathons, Case Competitions</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Creative & Domain</h3>
+      <ul>
+        <li>UI/UX & Figma, Graphic/Video Editing</li>
+        <li>Content Writing, Journalism Projects</li>
+        <li>Lab/Field Work, Research Mini‑Projects</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Exams After Degree (Govt/PG) -->
+  <h2 class="section-title">🏆 Exams After Degree</h2>
+  <div class="container">
+    <div class="card">
+      <h3>Postgraduate Entrance</h3>
+      <ul>
+        <li>MBA: <a href="https://iimcat.ac.in" target="_blank">CAT</a>, XAT, MAT, CMAT, State CETs</li>
+        <li>MCA: <a href="https://nimcet.in" target="_blank">NIMCET</a>, State MCA CETs</li>
+        <li>MSc: <a href="https://jam.iitg.ac.in" target="_blank">IIT‑JAM</a>, University exams</li>
+        <li>MA/MCom: University entrance / merit</li>
+        <li>Law (3‑yr LL.B): State LAWCET/University exams</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Research & Teaching</h3>
+      <ul>
+        <li>UGC‑NET (after Master’s) for JRF/Assistant Professor</li>
+        <li>CSIR‑NET (Science streams)</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Government & Banking</h3>
+      <ul>
+        <li>UPSC CSE, State PSCs</li>
+        <li>SSC CGL/CHSL</li>
+        <li>IBPS/ SBI PO & Clerk</li>
+        <li>Railways, Insurance (NIACL, LIC AAO)</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Career Paths -->
+  <h2 class="section-title">💼 Career Paths & Roles</h2>
+  <div class="container">
+    <div class="card">
+      <h3>IT & Analytics</h3>
+      <ul>
+        <li>Software/Frontend Developer, QA Engineer</li>
+        <li>Data Analyst, BI Analyst, Junior Data Scientist</li>
+        <li>Cloud/DevOps Associate, Cybersecurity Analyst</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Business & Finance</h3>
+      <ul>
+        <li>Financial Analyst, Accountant, Tax Associate</li>
+        <li>Marketing/SEO Executive, Sales & Operations</li>
+        <li>HR Associate, Business Development</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Creative & Media</h3>
+      <ul>
+        <li>UI/UX Designer, Graphic/Video Editor</li>
+        <li>Content Writer, Social Media Manager</li>
+        <li>Journalist, PR/Communications</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 NEXT STEP | Guiding Students to Success
+  </footer>
+
+</body>
+</html>

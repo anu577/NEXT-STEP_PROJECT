@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXT STEP – MPC Detailed Guide</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      /* 🌌 Dark Gradient Background */
+      background: linear-gradient(135deg, #0f0f1a, #1a1a40, #2d1f4d);
+      color: #fff;
+      min-height: 100vh;
+    }
+
+    header {
+      position: relative;
+      background: url('https://images.unsplash.com/photo-1522199710521-72d69614c702?ixlib=rb-4.0.3&auto=format&fit=crop&w=1400&q=80') no-repeat center/cover;
+      height: 250px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    header::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.6);
+    }
+
+    header h1 {
+      position: relative;
+      font-size: 2.8rem;
+      font-weight: 600;
+      color: #ffd700;
+      z-index: 1;
+    }
+
+    h2.section-title {
+      text-align: center;
+      margin: 40px 0 20px;
+      font-size: 2rem;
+      color: #ffebcd;
+      text-shadow: 0 0 10px rgba(255,215,0,0.7);
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+
+    /* ✨ Glass Card */
+    .card {
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 20px;
+      padding: 25px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 40px rgba(0,0,0,0.6);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      font-size: 1.6rem;
+      color: #ffd700;
+    }
+
+    .card p, .card li {
+      font-size: 1rem;
+      color: #f1f1f1;
+      line-height: 1.5;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul li {
+      margin: 8px 0;
+    }
+
+    a {
+      color: #ffd7b5;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    a:hover {
+      color: #ffd700;
+    }
+
+    /* 🌸 Elegant Dropdown */
+    .dropdown-container {
+      text-align: center;
+      margin: 50px 0;
+    }
+
+    select {
+      padding: 12px 20px;
+      border-radius: 12px;
+      border: none;
+      font-size: 1rem;
+      font-family: inherit;
+      background: linear-gradient(135deg, #ffd700, #ff69b4, #f5deb3);
+      color: #111;
+      font-weight: bold;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    select:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 15px rgba(255,215,0,0.8);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0,0,0,0.6);
+      font-size: 0.9rem;
+      margin-top: 40px;
+      color: #ccc;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>📘 NEXT STEP – MPC Detailed Guide</h1>
+  </header>
+
+  <!-- About MPC -->
+  <h2 class="section-title">ℹ️ About MPC</h2>
+  <div class="container">
+    <div class="card">
+      <h3>More About MPC</h3>
+      <p>
+        The MPC (Mathematics, Physics, Chemistry) stream is one of the most popular intermediate branches.  
+        It builds a strong foundation in analytical, logical, and problem-solving skills.  
+        MPC is highly valued for students aiming for technical and professional careers.
+      </p>
+      <p>
+        Students opting for MPC open doors to various prestigious fields like Engineering, Architecture, Defence,  
+        and emerging areas like Artificial Intelligence, Robotics, and Data Science.
+      </p>
+    </div>
+  </div>
+
+  <!-- Subjects -->
+  <h2 class="section-title">📖 Subjects & Syllabus Overview</h2>
+  <div class="container">
+    <div class="card">
+      <h3>Mathematics</h3>
+      <ul>
+        <li>Algebra & Trigonometry</li>
+        <li>Calculus</li>
+        <li>Probability & Statistics</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Physics</h3>
+      <ul>
+        <li>Mechanics</li>
+        <li>Waves & Optics</li>
+        <li>Electricity & Magnetism</li>
+        <li>Modern Physics</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Chemistry</h3>
+      <ul>
+        <li>Physical Chemistry</li>
+        <li>Organic Chemistry</li>
+        <li>Inorganic Chemistry</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Exams After MPC -->
+  <h2 class="section-title">📝 Exams After MPC</h2>
+  <div class="container">
+    <div class="card">
+      <h3>Engineering Entrance Exams</h3>
+      <ul>
+        <li><a href="https://eamcet.tsche.ac.in" target="_blank">TS EAMCET – Telangana</a></li>
+        <li><a href="https://cets.apsche.ap.gov.in/EAPCET" target="_blank">AP EAMCET – Andhra Pradesh</a></li>
+        <li><a href="https://jeemain.nta.nic.in" target="_blank">JEE Main</a></li>
+        <li><a href="https://jeeadv.ac.in" target="_blank">JEE Advanced</a></li>
+        <li><a href="https://bitsadmission.com" target="_blank">BITSAT</a></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Architecture & Design</h3>
+      <ul>
+        <li><a href="https://www.nata.in" target="_blank">NATA</a></li>
+        <li><a href="https://jeemain.nta.nic.in" target="_blank">JEE (Paper 2 – Architecture)</a></li>
+        <li><a href="https://www.nid.edu" target="_blank">NID DAT</a></li>
+        <li><a href="https://www.uceed.iitb.ac.in" target="_blank">UCEED</a></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Defence Exams</h3>
+      <ul>
+        <li><a href="https://www.upsc.gov.in" target="_blank">NDA (National Defence Academy)</a></li>
+        <li><a href="https://afcat.cdac.in" target="_blank">AFCAT (Air Force Common Admission Test)</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Courses After MPC -->
+<h2 class="section-title">🎓 Courses After MPC</h2>
+<div class="container">
+  <div class="card">
+    <h3>Engineering & Technology</h3>
+    <ul>
+      <li>B.Tech (Engineering – CSE, ECE, Mechanical, Civil, AI, etc.)</li>
+      <li>B.Arch (Architecture)</li>
+      <li>B.Plan (Planning & Design)</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Science Streams</h3>
+    <ul>
+      <li>B.Sc Mathematics</li>
+      <li>B.Sc Physics</li>
+      <li>B.Sc Chemistry</li>
+      <li>B.Sc Computer Science / Data Science</li>
+      <li>B.Sc Artificial Intelligence / Cyber Security</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Defence & Government</h3>
+    <ul>
+      <li>National Defence Academy (NDA)</li>
+      <li>Indian Navy / Air Force Technical Entry</li>
+      <li>Merchant Navy</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Professional Programs</h3>
+    <ul>
+      <li>Law (5-Year Integrated LLB – CLAT, LSAT)</li>
+      <li>Management (BBA, BMS)</li>
+      <li>Design (NIFT, NID, UCEED)</li>
+      <li>Hotel Management (BHMCT)</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Other Options</h3>
+    <ul>
+      <li>Polytechnic / Diploma Courses</li>
+      <li>Paramedical Programs</li>
+      <li>Certificate & Skill Development Courses</li>
+    </ul>
+  </div>
+</div>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 NEXT STEP | Guiding Students to Success
+  </footer>
+
+</body>
+</html>
